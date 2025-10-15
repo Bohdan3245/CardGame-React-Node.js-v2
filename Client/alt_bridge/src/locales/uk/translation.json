@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Головна",
+    "play": "Грати",
+    "rules": "Правила",
+    "profile": "Профіль",
+    "sign-in": "Увійти"
+  },
+  "lobby": {
+    "createLobby": "Створити Лобі",
+    "findLobby": "Знайти Лобі",
+    "type": "Тип Лобі",
+    "public": "Публічний",
+    "privat": "Приватний",
+    "playerCount": "Кількість гравців",
+    "createButton": "Створити",
+    "findButton": "Долучитись"
+  },
+  "authReg": {
+    "sign-in": "Вхід",
+    "sign-up": "Регістрація",
+    "name": "Ім'я",
+    "pass": "Пароль",
+    "repeatPass": "Підтвердіть пароль",
+    "authButton": "Увійти",
+    "regButton": "Зареєструватися",
+    "showPass": "Показати пароль"
+  }
+}

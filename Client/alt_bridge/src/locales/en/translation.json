@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Home",
+    "play": "Play",
+    "rules": "Rules",
+    "profile": "Profile",
+    "sign-in": "Sign in"
+  },
+  "lobby": {
+    "createLobby": "Create Lobby",
+    "findLobby": "Find Lobby",
+    "type": "Lobby type",
+    "public": "Public",
+    "privat": "Privat",
+    "playerCount": "Number of players",
+    "createButton": "Create",
+    "findButton": "Join"
+  },
+  "authReg": {
+    "sign-in": "Login",
+    "sign-up": "Registration",
+    "name": "Name",
+    "pass": "Password",
+    "repeatPass": "Repeat password",
+    "authButton": "Sign in",
+    "regButton": "Register",
+    "showPass": "Show password"
+  }
+}
